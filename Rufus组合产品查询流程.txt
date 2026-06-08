@@ -1,0 +1,36 @@
+
+
+步骤 1：伪装成买家，套取核心使用场景：
+I really want to buy this, but I'm trying to figure out if it fits my lifestyle. Based on what other buyers say, what are the top 3 most common situations or specific places where people actually end up using this?  
+My screen reader prefers simple headers to break down information, so please start each situation directly with a Markdown header like ## 1., ## 2., and ## 3.
+
+返回一段类似下文的文字，
+“Based on customer reviews, here are the top 3 most common situations where people actually use this EZshoot Red Green Dot Sight:
+1.AR-15 and Rifle Target Shooting – The most frequent use case. Customers mount it on AR rifles and use it for both daytime target practice and range shooting at distances up to 80+ yards. Many mention it's "dead nuts right out of the box" for quick target acquisition.
+2.Air Rifle & Pellet Gun Shooting – Very popular with air rifle owners, especially for competitive target shooting. Customers report it holds zero reliably even after hundreds of shots with low-recoil air weapons.
+3.Crossbow and Hunting – Several customers use it for crossbow hunting and general hunting applications. The wide field of view and quick dot acquisition make it practical for moving targets, plus the weather-sealed design handles outdoor conditions well.
+Your background search for air gun sights suggests this aligns well with your interest—it's particularly well-regarded on air rifles and lower-recoil platforms.”
+
+记录后，提取出3个场景 定名为A / B / C   （该提取要依靠 HTML 字体大小来分辨）
+
+
+步骤 2.1：套取场景A 下“用完之后的自然顺延”：
+If I use this specifically [ ##场景A ], what do other buyer need to do immediately after using it? What small, cheap accessory should I buy together with this to help with using?
+
+
+步骤 2.2：套取场景A下“场景体验放大器”：
+I want to have the best experience using this [ ##场景A]. What is one small, compact extra item that other people usually buy to make using this product much more comfortable or convenient in that specific situation?
+
+
+步骤2.3：套取场景A下“高溢价礼盒”配置
+I am buying this as a gift for someone who uses it [ ##场景A]. I want the gift to look expensive and complete. What are 3 small but very useful accessories I can add to the gift box that go perfectly with this?
+
+全部A、 B 、C 三个场景都要全部提问以上3个问题，并做记录。
+
+
+步骤 3：套取原产品的“物理缺陷”以做防御配置 
+Before I buy this, I want to know the risks. What is the single most common physical problem or part that breaks, based on customer complaints? Is there a small tool or add-on I can buy to prevent that from happening?
+
+
+步骤 4：利用 FBT (经常一起购买) 的降级过滤
+I saw the 'Frequently Bought Together' section, but some of those items are too big. What are the top 3 smallest and cheapest items that buyers actually buy at the exact same time as this product?
